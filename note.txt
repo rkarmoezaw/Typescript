@@ -1,0 +1,13 @@
+Typescript
+    static language
+    Type Checking 
+    JS Compile
+    If Compiliation is successful, export .js file
+
+Javascript
+    dynamic language
+    let a = 'any type'
+    a = false
+    a = 123
+    a = 'string'
+    
